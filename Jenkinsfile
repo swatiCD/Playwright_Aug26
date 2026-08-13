@@ -1,53 +1,53 @@
 pipeline {
 
-agent any
+    agent any
 
-stages {
+            stages {
 
-stage('Build') {
+			stage('Build') {
 
-steps {
+			steps {
 
-echo 'Build World'
+					echo 'Build World'
 
-}
+					}
 
-}
+					}
 
-stage('Deploy') {
+	stage('Deploy'){
 
-steps {
+			steps 	{
 
-echo 'Deploy World'
+			echo 'Deploy World'
 
-}
+					}
 
-}
+				}
 
-stage('Test') {
+	stage('Test') {
 
-steps {
+				steps {
 
-echo 'Test World'
+						echo 'Test World'
 
-}
+						}
 
-}
+					}
 
-}
+			}
 
 post
 
-{
+		{
 
-always
+			always
 
-{
+				{
 
-emailext body: 'Summary', subject: 'Pipeline Status', to: 'swaticdandekar@gmail.com'
+					emailext body: 'Summary', subject: 'Pipeline Status', to: 'swaticdandekar@gmail.com'
 
-}
+				}
 
-}
+		}
 
 }
