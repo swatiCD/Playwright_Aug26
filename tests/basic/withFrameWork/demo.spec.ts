@@ -10,4 +10,5 @@ await page.waitForTimeout(2000);
 test('verify amazon page',  async({page})=>{
  
     await page.goto('https://www.amazon.in/');
+ console.log("***********test***********");
 });
